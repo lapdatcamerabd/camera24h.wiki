@@ -11,11 +11,17 @@ Công ty CAMERA 24H khẳng định với khả năng sáng tạo trí tuệ, n�
 
                               Với phương châm “ Trân trọng phục vụ từng phút, từng giây”
 
-Thông tin liên hệ:
-công ty CAMERA 24H
+
+Công ty CAMERA 24H
+
 Trụ sở chính: Số 401, đường tỉnh 747, Xã Hội Nghĩa, Thị Xã Tân Uyên - Bình Dương.
+
 Chi Nhánh: Thôn Đông Bình, Ấp Bùi Chu, Xã Bắc Sơn, H.Trảng Bom, Đồng Nai.
-Demo trưng bày sản phẩm: 278 Lũy Bán Bích, Phường Hòa Thạnh, Quận Tân Phú, Tp.HCM.
+
+Demo trưng bày sản phẩm: 278 Lũy Bán Bích, Phường Hòa Thạnh, Quận Tân Phú, TPHCM.
+
 Tel: 0938803646 - 097963 7113
+
 Email: trungtamlapdatcamera@gmail.com  
+
 Website: [http://camerahdchinhhang.com/](http://camerahdchinhhang.com/)
